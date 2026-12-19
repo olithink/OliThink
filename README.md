@@ -11,3 +11,6 @@ In order to play chess a chess GUI like xboard, cutechess, arena etc. is necessa
 
 In this repository there is a history of sources and executables for Linux, MacOSX and Windows.
 OliThink has been translated into a Java engine. The Java engine is weaker but less than expected.
+
+For more information about the development history of OliThink,
+see [HISTORY.md](HISTORY.md).
