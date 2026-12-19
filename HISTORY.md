@@ -42,7 +42,8 @@ The original design goal remains a compact chess engine with a relatively small 
 - Contemporary source headers for OliPow 2.2e (1997), OliThink 3.0.6 (2003), OliThink 4.1.1 (19 September 2003) and OliPerft 1.0.1 (1 January 2008).
 - [OliThink — Chess Programming Wiki](https://www.chessprogramming.org/OliThink), including its index of contemporary forum posts.
 - Oliver Brausch, *OliThink 5*, Winboard Forum, 29 October 2004.
-- Oliver Brausch and others, *OliPerft with divide Option as Pre Version for OliThink 5*, Computer Chess Club, December 2007–January 2008.
+- Oliver Brausch and others, [OliPerft with divide Option as Pre Version for OliThink 5](https://www.talkchess.com/forum/viewtopic.php?t=18590), Computer Chess Club, December 2007–January 2008.
+- Gerd Isenberg, [Re: OliPerft with divide Option as Pre Version for OliThink](https://www.talkchess.com/forum/viewtopic.php?p=165846#p165846), TalkChess, 31 December 2007.
 - Tord Romstad, [Re: Glaurung's loss against OliThink](https://talkchess.com/viewtopic.php?p=182570#p182570), TalkChess, 2 April 2008.
 - Tord Romstad, [Re: checks in q-search.](https://talkchess.com/viewtopic.php?p=215361#p215361), TalkChess, 4 September 2008.
 - [Stockfish 1.8 — src/misc.cpp](https://sources.debian.org/src/stockfish/1.8.0-4/src/misc.cpp), Debian Sources.
